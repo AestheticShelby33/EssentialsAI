@@ -1,16 +1,77 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# EssentialsAI
 
-Currently, two official plugins are available:
+EssentialsAI is a modern web application that leverages AI to boost productivity and creativity. It provides tools for content generation, image editing, resume review, and community sharing—all in a sleek, user-friendly interface.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## React Compiler
+- **AI Content Generation**
+	- Write full-length articles on any topic, with selectable length.
+	- Generate creative blog post titles based on keywords and categories.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **AI Image Tools**
+	- Generate images from text prompts in various styles (realistic, anime, cartoon, etc.), with an option to publish.
+	- Remove backgrounds from images automatically.
+	- Remove specific objects from images with a single click.
 
-## Expanding the ESLint configuration
+- **Resume Review**
+	- Upload your resume and receive instant, AI-generated feedback and suggestions.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **User Dashboard**
+	- View and manage all your created content (articles, images, etc.) in one place.
+
+- **Community Features**
+	- Browse and interact with published creations from other users.
+	- Like or unlike community creations.
+
+- **Authentication & User Management**
+	- Secure sign-in, sign-up, and user profile management with Clerk.
+
+- **Modern UI/UX**
+	- Fast, responsive interface built with React, Tailwind CSS, and Vite.
+	- Real-time notifications and multi-page navigation.
+
+## Tech Stack
+
+**Frontend (client):**
+- React (with JSX)
+- Vite (build tool)
+- Tailwind CSS (utility-first CSS framework)
+- React Router (routing)
+- Clerk (authentication, via @clerk/clerk-react)
+- Axios (HTTP client)
+- Lucide React (icons)
+- React Hot Toast (notifications)
+- React Markdown (markdown rendering)
+- ESLint (linting)
+- JavaScript/JSX
+
+**Backend (server):**
+- Node.js (JavaScript runtime)
+- Express (web framework)
+- Clerk (authentication, via @clerk/express)
+- OpenAI and Google Generative AI SDKs (AI features)
+- Neon (PostgreSQL serverless database, via @neondatabase/serverless)
+- Cloudinary (image hosting)
+- Multer (file uploads)
+- Axios (HTTP client)
+- PDF-Parse (PDF processing)
+- dotenv (environment variables)
+- CORS (cross-origin resource sharing)
+- Nodemon (development auto-reload)
+
+**Other:**
+- Uses ES Modules (`type: "module"`)
+- Environment variables for configuration
+- Modern JavaScript (ES6+)
+
+## How EssentialsAI Can Help You
+
+- **Content Creation:** Quickly generate articles, blog titles, and images for social media, blogs, or marketing.
+- **Image Editing:** Effortlessly remove backgrounds or unwanted objects from images for presentations, e-commerce, or design.
+- **Resume Improvement:** Get instant, AI-powered feedback on your resume to improve your job applications.
+- **Inspiration & Collaboration:** Discover and interact with community-generated content for ideas and networking.
+- **Productivity:** Automate repetitive creative tasks, saving time and boosting output.
+
+---
+Start using EssentialsAI to supercharge your daily workflow with the power of AI!
