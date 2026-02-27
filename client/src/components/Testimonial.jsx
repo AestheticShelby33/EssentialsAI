@@ -4,23 +4,23 @@ const Testimonial = () => {
     const dummyTestimonialData = [
         {
             image: "https://images.unsplash.com/photo-1633332755192-727a05c4013d?q=80&w=200",
-            name: 'John Doe',
-            title: 'Marketing Director, TechCorp',
-            content: 'ContentAI has revolutionized our content workflow. The quality of the articles is outstanding, and it saves us hours of work every week.',
-            rating: 4,
+            name: 'Priya Sharma',
+            title: 'Marketing Director, InnovateX',
+            content: 'EssentialsAI has completely streamlined our content and image creation. The AI-generated articles are insightful and save my team hours every week.',
+            rating: 5,
         },
         {
             image: "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?q=80&w=200",
-            name: 'Jane Smith',
-            title: 'Content Creator, TechCorp',
-            content: 'ContentAI has made our content creation process effortless. The AI tools have helped us produce high-quality content faster than ever before.',
+            name: 'Alex Kim',
+            title: 'Freelance Designer',
+            content: 'With EssentialsAI, removing backgrounds and objects from images is effortless. It has become my go-to tool for quick edits and creative inspiration.',
             rating: 5,
         },
         {
             image: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=200&h=200&auto=format&fit=crop",
-            name: 'David Lee',
-            title: 'Content Writer, TechCorp',
-            content: 'ContentAI has transformed our content creation process. The AI tools have helped us produce high-quality content faster than ever before.',
+            name: 'Sara Williams',
+            title: 'Content Writer, BlogSphere',
+            content: 'I use EssentialsAI daily for generating blog titles and articles. The quality is impressive, and the resume review feature helped me land my last job!',
             rating: 4,
         },
     ]
